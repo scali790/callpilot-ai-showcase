@@ -2,6 +2,10 @@
 
 **AI phone assistant for Swiss SMEs.**
 
+![Illustrative call and handoff · no recording or customer data](assets/workflow-mockup.svg)
+
+*Illustrative mockup with fictional data. It shows the workflow, not a screenshot of the product.*
+
 CallPilot helps small and medium-sized businesses stay reachable when their team cannot answer every call. The product uses AI voice automation to handle incoming calls, understand intent and support structured follow-up workflows.
 
 [Visit CallPilot](https://callpilot.ch)
