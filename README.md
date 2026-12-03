@@ -21,6 +21,16 @@ CallPilot provides an AI phone assistant designed for practical business use:
 - works across multilingual customer interactions
 - connects voice interactions with operational workflows
 
+## Example: a missed call becomes a callback
+
+*Illustrative example using a fictional caller and business.*
+
+1. A caller reaches a Swiss service business after hours and asks for a quote.
+2. The assistant clarifies the service needed, the postcode and a preferred callback time.
+3. The team receives a short, structured summary and decides how to follow up. Questions outside the agreed scope go to a person rather than getting a guessed answer.
+
+**My contribution:** I built the voice workflow, designed the conversation and qualification rules, and tested calls and handoffs.
+
 ## Product approach
 
 CallPilot is built as a production product rather than a standalone voice demo. The public experience, voice layer, business logic, analytics and operational tooling are designed as one system.
